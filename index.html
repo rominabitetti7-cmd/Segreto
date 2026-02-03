@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Segreto</title>
+</head>
+<body style="font-family: Arial; text-align: center; padding: 40px;">
+
+  <h2 id="titolo">Completa la frase</h2>
+
+  <!-- DOMANDA 1 -->
+  <div id="q1">
+    <p>Se nel mondo...</p>
+    <input id="a1" placeholder="Scrivi qui">
+    <br><br>
+    <button onclick="check1()">Continua</button>
+  </div>
+
+  <!-- DOMANDA 2 -->
+  <div id="q2" style="display:none;">
+    <p>Le palle...</p>
+    <input id="a2" placeholder="Scrivi qui">
+    <br><br>
+    <button onclick="check2()">Continua</button>
+  </div>
+
+  <!-- DOMANDA 3 -->
+  <div id="q3" style="display:none;">
+    <p>Liquido...</p>
+    <input id="a3" placeholder="Scrivi qui">
+    <br><br>
+    <button onclick="check3()">Continua</button>
+  </div>
+
+  <!-- MESSAGGIO FINALE -->
+  <div id="finale" style="display:none; margin-top:40px;">
+    <h1>💍 Mi vuoi sposare? 💍</h1>
+  </div>
+
+  <script>
+    function check1() {
+      if (a1.value.toLowerCase().trim() === "ci fosse un po' di bene") {
+        q1.style.display = "none";
+        q2.style.display = "block";
+      } else {
+        alert("Riprova 😉");
+      }
+    }
+
+    function check2() {
+      if (a2.value.toLowerCase().trim() === "sono le tette del pisello") {
+        q2.style.display = "none";
+        q3.style.display = "block";
+      } else {
+        alert("Non proprio 😏");
+      }
+    }
+
+    function check3() {
+      if (a3.value.toLowerCase().trim() === "accqualcosa") {
+        q3.style.display = "none";
+        finale.style.display = "block";
+      } else {
+        alert("Ci sei quasi 😌");
+      }
+    }
+  </script>
+
+</body>
+</html>
